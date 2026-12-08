@@ -80,8 +80,9 @@ gen/go/hello/v1/hellov1connect/   # generated: connect-go handlers/clients
 docs/                             # design docs (000-, 001-, ...)
 ```
 
-Plugins (`protoc-gen-go`, `protoc-gen-connect-go`) run via `go run` pinned by
-`go.mod` — nothing to install, identical output everywhere.
+Plugins (`protoc-gen-go`, `protoc-gen-connect-go`) are the prebuilt binaries in the devtools image,
+pinned there alongside `buf` — nothing to install, identical output everywhere. `go.mod` pins the
+matching `google.golang.org/protobuf` / `connectrpc.com/connect` versions; bump both together.
 
 ## Differences from `huntful-contracts`
 
